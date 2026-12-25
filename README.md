@@ -1,4 +1,4 @@
-✈️ Indian Airlines Performance Analysis – Power BI
+**✈️ Indian Airlines Performance Analysis – Power BI**
 
 📌 Project Overview
 
